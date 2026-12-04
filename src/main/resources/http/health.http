@@ -1,0 +1,16 @@
+@baseUrl = http://localhost:9098
+
+### Health
+GET {{baseUrl}}/actuator/health
+### Metrics
+GET {{baseUrl}}/actuator/metrics
+### Logger
+GET {{baseUrl}}/actuator/loggers
+### Info
+GET {{baseUrl}}/actuator/info
+### Prometheus
+GET {{baseUrl}}/actuator/prometheus
+
+### PRODUCT
+GET {{baseUrl}}/api/v1/products/1
+Accept: application/json
